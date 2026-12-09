@@ -35,7 +35,7 @@ I am a Software Engineering undergraduate at CINEC Campus, focused on full-stack
 
 ### 📊 GitHub Stats & Streak
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Dineth1008&show_icons=true&theme=tokyonight&hide_border=true" alt="Dineth1008's GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Dineth1008&show_icons=true&theme=tokyonight&hide_border=true" alt="Dineth1008's GitHub Stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=Dineth1008&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
