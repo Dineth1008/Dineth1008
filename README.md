@@ -19,9 +19,25 @@
 I am a Software Engineering undergraduate at CINEC Campus, focused on full-stack web and mobile application development. I love blending clean code with thoughtful UI/UX design.
 
 ### 🛠️ Tech Stack
-* **Frontend:** React, Next.js, HTML, CSS, Tailwind
-* **Mobile & Design:** Flutter, Dart, Figma
-* **Backend & Database:** Node.js, PHP, MySQL, Firebase
+- **Frontend:** React, Next.js, HTML, CSS, Tailwind
+- **Mobile & Design:** Flutter, Dart, Figma
+- **Backend & Database:** Node.js, PHP, MySQL, Firebase
+
+<br/>
+
+### 🚀 Featured Projects
+- **SEYORA** – Full-stack beauty & skincare e-commerce platform with an admin dashboard *(Next.js, Supabase, Vercel)*
+- **RentKaranna.Lk** – District-based part-time job & rental mobile app with real-time notifications *(Flutter, Supabase)*
+- **Tech Care** – Centralized IT support ticketing system built for CINEC Campus *(React, Tailwind CSS, Firebase)*
+- **Smart Safari** – Real-time wildlife tracking & information system *(Published research at CIRS 2026)*
+
+<br/>
+
+### 📊 GitHub Stats & Streak
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Dineth1008&show_icons=true&theme=tokyonight&hide_border=true" alt="Dineth1008's GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Dineth1008&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
 
 <br/>
 
@@ -37,6 +53,9 @@ I am a Software Engineering undergraduate at CINEC Campus, focused on full-stack
 <br/>
 
 <div align="center">
+  <a href="https://dineth1008.github.io/My_-New-Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/dineth-sewmina-kaluarachchi-856710321/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
